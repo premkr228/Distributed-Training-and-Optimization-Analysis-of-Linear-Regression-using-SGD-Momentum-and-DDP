@@ -1,0 +1,2 @@
+# Distributed-Training-and-Optimization-Analysis-of-Linear-Regression-using-SGD-Momentum-and-DDP
+Project is a comprehensive experimental of how different gradient-based optimization strategies behave when training a Linear Regression model, both locally &amp; in distributed/accelerated environments. It combines theory, implementation, performance analysis, &amp; profiling, making it a strong demonstration of optimization and systems-level ML concepts.
